@@ -1,0 +1,16 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 96px;
+    .links{
+        display: flex;
+        align-items: center;
+        gap: 56px;
+        .ahref{
+         display: flex;
+         gap: 40px;
+         align-items: center;     
+   }
+    }
+}

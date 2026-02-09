@@ -1,0 +1,22 @@
+header{
+    background-image: url(./headback.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    padding: 105px 202px;
+    .headtext{
+        backdrop-filter: blur(10px);
+        background: #FFFFFF26;
+        width: 718px;
+height: 490px;
+opacity: 1;
+padding-top: 40px;
+padding-right: 40px;
+padding-bottom: 48px;
+padding-left: 40px;
+gap: 16px;
+display: flex;
+flex-direction: column;
+border-radius: 20px;
+    }
+}   

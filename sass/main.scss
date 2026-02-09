@@ -1,0 +1,83 @@
+@import 'nav';
+@import 'header';
+@import 'button';
+@import 'section';
+@import 'footer';
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #282828;
+    width: 100%;
+}
+a{
+    font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+color: #fff;
+line-height: 140%;
+letter-spacing: 2%;
+text-decoration: none;
+}
+h1{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 80px;
+color: #fff;
+line-height: 140%;
+letter-spacing: 2%;
+}
+p{
+    font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 24px;
+color: #fff;
+line-height: 140%;
+letter-spacing: 2%;
+}
+h2{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 56px;
+color: #fff;
+line-height: 140%;
+letter-spacing: 2%;
+}
+h6{
+    font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+color: #FFFFFFCC;
+line-height: 140%;
+letter-spacing: 2%;
+}
+.text{
+    text-align: center;
+    padding-bottom: 64px;
+    margin-top: 140px;
+}
+h3{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+color: #fff;
+line-height: 140%;
+letter-spacing: 2%;
+text-transform: uppercase;
+}
+h4{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+color: #fff;
+line-height: 140%;
+letter-spacing: 2%;
+}

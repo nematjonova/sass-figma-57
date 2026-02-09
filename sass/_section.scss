@@ -1,0 +1,145 @@
+.first{
+    padding: 140px 96px;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    .card{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .cardtext{
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+    }
+}
+.second{
+    padding:50px 96px ;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    .cards{
+        display: flex;
+        align-items: center;
+       justify-content: space-between;
+        .card{
+            border: 1px solid #FFFFFF80;
+            width: 410px;
+height: 512px;
+opacity: 1;
+padding-top: 16px;
+padding-right: 16px;
+padding-bottom: 32px;
+padding-left: 16px;
+gap: 24px;
+border-radius: 20px;
+border-width: 1px;
+display: flex;
+flex-direction: column;
+gap: 24px;
+.cardtext{
+display: flex;
+flex-direction: column;
+gap: 24px;
+}
+        }
+    }
+        .cardss{
+        display: flex;
+        align-items: center;
+    gap: 24px;
+        .card{
+            border: 1px solid #FFFFFF80;
+            width: 410px;
+height: 512px;
+opacity: 1;
+padding-top: 16px;
+padding-right: 16px;
+padding-bottom: 32px;
+padding-left: 16px;
+gap: 24px;
+border-radius: 20px;
+border-width: 1px;
+display: flex;
+flex-direction: column;
+gap: 24px;
+.cardtext{
+display: flex;
+flex-direction: column;
+gap: 24px;
+}
+        }
+    }
+}
+.third{
+    padding: 50px 96px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    .cards{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .card{
+            border: 1px solid #FFFFFF80;
+            width: 402px;
+            display: flex;
+            flex-direction: column;
+height: 270px;
+opacity: 1;
+gap: 8px;
+border-radius: 20px;
+border-width: 1px;
+padding: 16px;
+h6{
+    font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+color: #FFFFFFCC;
+line-height: 140%;
+letter-spacing: 2%;
+}
+        }
+    }
+}
+.four{
+
+    padding: 48px 96px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    background: #FFFFFF1A;
+   text-align: center;
+   margin-top: 140px;
+}
+.five{
+    display: flex;
+    padding: 50px 96px;
+    align-items: center;
+    gap: 25px;
+    justify-content: center;
+    .cards{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+.six{
+    display: flex;
+    align-items: center;
+    padding: 140px 100px;
+    gap: 24px;
+    justify-content: center;
+    .sixtexts{
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        .inp{
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+    }
+}

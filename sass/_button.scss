@@ -1,0 +1,41 @@
+button{
+    padding: 14.5px 32px;
+    border: none;
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+color: #111111;
+line-height: 140%;
+letter-spacing: 2%;
+background: linear-gradient(139.94deg, #5C5C5C 1.86%, #CDCBCB 44.24%, #5C5C5C 96.52%);
+border-radius: 10px;
+display: flex;
+gap: 16px;
+justify-content: center;
+}
+input{
+    padding: 16px 16px;
+    border: none;
+    border-radius: 5px;
+    width: 612px;
+height: 53px;
+opacity: 1;
+gap: 10px;
+}
+input::placeholder{
+    font-family: Inter;
+font-weight: 500;
+font-size: 20px;
+color: #AFAFAF;
+line-height: 21px;
+letter-spacing: 0%;
+}
+.massege{
+width: 612px;
+height: 100px;
+opacity: 1;
+gap: 10px;
+border-radius: 5px;
+padding: 16px;
+}
